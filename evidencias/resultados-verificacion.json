@@ -1,0 +1,391 @@
+{
+  "date": "2026-11-30",
+  "browser": "158.0.4370.45",
+  "checks": [
+    {
+      "name": "Registro vacío: error visible y foco en nombre",
+      "pass": true
+    },
+    {
+      "name": "Registro completo en tres pasos",
+      "pass": true
+    },
+    {
+      "name": "Medicina vacía: nombre y cantidad identifican errores",
+      "pass": true
+    },
+    {
+      "name": "Elegir noche establece hora 20:00",
+      "pass": true
+    },
+    {
+      "name": "Resumen conserva datos de entrada",
+      "pass": true
+    },
+    {
+      "name": "Volver a corregir conserva cantidad",
+      "pass": true
+    },
+    {
+      "name": "Guardar medicina muestra detalle",
+      "pass": true
+    },
+    {
+      "name": "Confirmar agrega una toma",
+      "pass": true
+    },
+    {
+      "name": "Deshacer elimina registro y devuelve pendiente",
+      "pass": true
+    },
+    {
+      "name": "Una toma confirmada no permite duplicación",
+      "pass": true
+    },
+    {
+      "name": "Compartir cita sin permiso está bloqueado",
+      "pass": true
+    },
+    {
+      "name": "Cita vacía identifica fecha faltante",
+      "pass": true
+    },
+    {
+      "name": "Nueva cita guardada con hora correcta",
+      "pass": true
+    },
+    {
+      "name": "Consentimiento permite aviso simulado",
+      "pass": true
+    },
+    {
+      "name": "Retirar permiso oculta avisos",
+      "pass": true
+    },
+    {
+      "name": "Retirar permiso bloquea nuevos avisos",
+      "pass": true
+    },
+    {
+      "name": "Resumen profesional requiere permiso propio",
+      "pass": true
+    },
+    {
+      "name": "Resumen visible solo al autorizar",
+      "pass": true
+    },
+    {
+      "name": "Retirar permiso profesional oculta resumen",
+      "pass": true
+    },
+    {
+      "name": "Texto al 200 % sin desbordamiento horizontal a 320 px",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: home",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: medicines",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: add",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: review",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: reminder",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: appointments",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: appointment",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: family",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: help",
+      "pass": true
+    },
+    {
+      "name": "Reflujo 320 px y texto 200 %: learn",
+      "pass": true
+    },
+    {
+      "name": "Persistencia de medicina, cita y nombre al recargar",
+      "pass": true
+    },
+    {
+      "name": "Acceso de teclado al enlace de salto",
+      "pass": true
+    },
+    {
+      "name": "Enlace de salto mueve foco al contenido",
+      "pass": true
+    },
+    {
+      "name": "Entradas se muestran como texto y no como HTML",
+      "pass": true
+    }
+  ],
+  "axe": [
+    {
+      "screen": "Bienvenida",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "screen": "Registro con error",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 26,
+      "incomplete": []
+    },
+    {
+      "screen": "Consentimiento inicial",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    },
+    {
+      "screen": "Hoy",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 22,
+      "incomplete": []
+    },
+    {
+      "screen": "Medicinas",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "screen": "Agregar con errores",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 26,
+      "incomplete": []
+    },
+    {
+      "screen": "Revisión de medicina",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    },
+    {
+      "screen": "Detalle de medicina",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 22,
+      "incomplete": []
+    },
+    {
+      "screen": "Recordatorio",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "screen": "Toma registrada",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 22,
+      "incomplete": []
+    },
+    {
+      "screen": "Citas",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "screen": "Detalle de cita",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "screen": "Agregar cita",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 22,
+      "incomplete": []
+    },
+    {
+      "screen": "Familia con permiso",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 24,
+      "incomplete": []
+    },
+    {
+      "screen": "Permiso profesional",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 23,
+      "incomplete": []
+    },
+    {
+      "screen": "Resumen profesional visible",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 26,
+      "incomplete": []
+    },
+    {
+      "screen": "Ayuda",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    },
+    {
+      "screen": "Preferencias",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 23,
+      "incomplete": []
+    },
+    {
+      "screen": "Preferencias a 200 % y 320 px",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 26,
+      "incomplete": []
+    },
+    {
+      "screen": "Tableta",
+      "version": "4.11.0",
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    }
+  ],
+  "screens": [
+    "M00-bienvenida",
+    "M01-registro",
+    "M02-hoy",
+    "M03-medicinas",
+    "M04-agregar",
+    "M05-revision",
+    "M06-recordatorio",
+    "M07-cita",
+    "M08-familia",
+    "M09-ajustes"
+  ],
+  "competitors": [
+    {
+      "name": "MyTherapy",
+      "url": "https://www.mytherapyapp.com/",
+      "status": "executed",
+      "version": "4.11.0",
+      "title": "Medication Reminder and Pill Tracker App 💊⏰📲– MyTherapy",
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "name": "Medisafe",
+      "url": "https://www.medisafe.com/",
+      "status": "executed",
+      "version": "4.11.0",
+      "title": "Patient Engagement Platform for Pharma | Medisafe",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "nodes": 2,
+          "examples": [
+            "<p class=\"para-home-about\" aria-label=\"Medisafe helps brands extend support directly into patients' daily lives, activating patients earlier, keeping them engaged in therapy longer, and generating measurable outcomes across the treatment journey.\">",
+            "<p p-cta-1-load=\"\" class=\"para-cta-1 text-size-medium max-ch\" aria-label=\"See how Medisafe helps pharmaceutical teams activate patients, improve adherence, and measure outcomes across their portfolio.\">"
+          ]
+        },
+        {
+          "id": "aria-required-children",
+          "impact": "critical",
+          "help": "Certain ARIA roles must contain particular children",
+          "nodes": 1,
+          "examples": [
+            "<div role=\"list\" class=\"collection-list-home-resources swiper-wrapper w-dyn-items\" id=\"swiper-wrapper-2aa992d8629887a9\" aria-live=\"polite\">"
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": "serious",
+          "help": "Interactive controls must not be nested",
+          "nodes": 2,
+          "examples": [
+            "<div class=\"c-slider-btn-element is-prev swiper-button-disabled\" tabindex=\"-1\" role=\"button\" aria-label=\"Previous slide\" aria-controls=\"swiper-wrapper-2aa992d8629887a9\" aria-disabled=\"true\">",
+            "<div class=\"c-slider-btn-element is-next\" tabindex=\"0\" role=\"button\" aria-label=\"Next slide\" aria-controls=\"swiper-wrapper-2aa992d8629887a9\" aria-disabled=\"false\">"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "nodes": 2,
+          "examples": [
+            "<a href=\"https://medisafe.app.link/epAgvEjiZlb\" target=\"_blank\" class=\"footer-link-download-badge w-inline-block\">",
+            "<a href=\"https://medisafe.app.link/oZtjM7miZlb\" target=\"_blank\" class=\"footer-link-download-badge w-inline-block\">"
+          ]
+        }
+      ],
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        }
+      ]
+    },
+    {
+      "name": "CareClinic",
+      "url": "https://careclinic.io/",
+      "status": "blocked",
+      "version": "4.11.0",
+      "title": "Attention Required! | Cloudflare",
+      "scope": "Página de bloqueo; excluida del análisis del sitio objetivo.",
+      "discarded_block_page_scan": {
+        "violations": [],
+        "passes": 11,
+        "incomplete": [
+          {
+            "id": "link-in-text-block",
+            "nodes": 1
+          }
+        ]
+      }
+    }
+  ],
+  "scope_note": "Axe analiza estados web muestreados. La comparación de páginas públicas no evalúa las aplicaciones nativas. Investigación de usuarios simulada."
+}
